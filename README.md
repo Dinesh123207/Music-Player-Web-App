@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Music-Player-Web-App — Project Banner" />
+</p>
+
 # Music Player Web App (Django)
 
 ## Detailed Summary
